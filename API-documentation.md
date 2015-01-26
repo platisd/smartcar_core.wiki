@@ -33,15 +33,15 @@ In order to start using the Smartcar Core library in your Arduino sketch, you ha
 
 These two lines have to be written by you every time if you want to use the library.
 
-## API components [[#api-components]]
-[[### Smartcar()|smartcar-constructor]]
+## API components
+### Smartcar()
 The constructor of a Smartcar instance. You have to instantiate a Smartcar in order to be able to control it. You should do this _before_ your `void setup()` function in order for the instance variable to be globally accessible in your sketch.
 
 **Example**
 
     Smartcar simeon;
 
-[[### void goForward()|#goforward]]
+### void goForward()|#goforward
 Keep driving the Smartcar forward at the default speed. Driving forward means that all motors are spinning towards the front of the car, at the same (default in this case) speed.
 
 **Example**
