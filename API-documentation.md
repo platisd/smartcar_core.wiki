@@ -7,7 +7,7 @@ Here you can find the Smartcar Core API documentation that will allow you to use
 * Dependencies
 * API Components
     * Smartcar()
-    * [void goForward()](goforward)
+    * [void goForward()](#goforward)
     * void goForward(int centimeters)
     * void goBackward()
     * void goBackward(int centimeters)
@@ -41,7 +41,7 @@ The constructor of a Smartcar instance. You have to instantiate a Smartcar in or
 
     Smartcar simeon;
 
-[[### void goForward()|goforward]]
+[[### void goForward()|#goforward]]
 Keep driving the Smartcar forward at the default speed. Driving forward means that all motors are spinning towards the front of the car, at the same (default in this case) speed.
 
 **Example**
