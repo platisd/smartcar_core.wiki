@@ -7,9 +7,9 @@ Here you will find all the appropriate documentation you need to get you going w
 
 * Start-up guide
 * [API documentation]
+* [Example sketches]
 * Hardware schematics
 * Modify the API
-* [Example sketches]
 
 [API documentation]:API-documentation
 [Example sketches]:Example-sketches
