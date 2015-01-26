@@ -14,6 +14,7 @@ These two lines have to be written by you every time if you want to use the libr
 ## API components
 ### Smartcar();
 The constructor of a Smartcar instance. You have to instantiate a Smartcar in order to be able to control it.
+
 **Example**
 
     Smartcar simeon;
