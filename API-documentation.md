@@ -26,7 +26,7 @@ Here you can find the Smartcar Core API documentation that will allow you to use
     * [void setRightMotorsSpeed (int speed)](#void-setrightmotorsspeed-int-speed)
 
 ## Dependencies
-In order to start using the Smartcar Core library in your Arduino sketch, you have to include the Smartcar Core library, the Wire library, as well as the Adafruit Motor Shield library. You do that in the standard C way, by using the `#include` statements like this:
+In order to start using the Smartcar Core library in your Arduino sketch, you have to include the Smartcar Core library, the Wire library, as well as the [Adafruit Motor Shield library](https://github.com/adafruit/Adafruit-Motor-Shield-library). This is necessary  due to the fact that the Smartcar Core library used the one by Adafruit, in order to utilize the motor shield. Moreover, the Wire library, is used for the I2C connection with the magnetometer that helps us calculate orientation. You can achieve that in the standard C way, by using the `#include` statements like this:
 
     #include <AFMotor.h>
     #include <Wire.h>
