@@ -29,8 +29,8 @@ Here you can find the Smartcar Core API documentation that will allow you to use
 In order to start using the Smartcar Core library in your Arduino sketch, you have to include the Smartcar Core library, the Wire library, as well as the Adafruit Motor Shield library. You do that in the standard C way, by using the `#include` statements like this:
 
     #include <AFMotor.h>
-    #include <Smartcar.h>
     #include <Wire.h>
+    #include <Smartcar.h>
 
 These two lines have to be written by you every time if you want to use the library.
 
