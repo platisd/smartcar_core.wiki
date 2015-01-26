@@ -8,7 +8,7 @@ Here you can find the Smartcar Core API documentation that will allow you to use
 * [API Components](#api-components)
     * Smartcar()
     * [void goForward()](#void-goforward)
-    * [void goForward(int centimeters)](#void-goforward)
+    * [void goForward(int centimeters)](#void-goforward-int-centimeters)
     * void goBackward()
     * void goBackward(int centimeters)
     * void turnFrontRight()
