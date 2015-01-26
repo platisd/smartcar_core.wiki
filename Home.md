@@ -9,6 +9,7 @@ Here you will find all the appropriate documentation you need to get you going w
 * [API documentation]
 * Hardware schematics
 * Modify the API
-* Example sketches
+* [Example sketches]
 
 [API documentation]:API-documentation
+[Example sketches]:Example-sketches
