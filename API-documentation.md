@@ -138,8 +138,11 @@ The direction of left-side motors is set. If motors are already moving at a spec
 * `RELEASE` to stop the spinning of the said motors (setting direction to `RELEASE` on both sides is equivalent to `stop()`)
 
 **Example**
+
     simeon.setLeftMotorsDirection(FORWARD);
+
     simeon.setLeftMotorsDirection(BACKWARD);
+
     simeon.setLeftMotorsDirection(RELEASE);
 
 ### void setRightMotorsDirection(int direction)
