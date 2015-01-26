@@ -4,26 +4,26 @@
 Here you can find the Smartcar Core API documentation that will allow you to use the Smartcar Core library in order to easily control the Smartcar. You can find the various accessible API components as well as usage examples.
 
 ## Contents
-* Dependencies
+* [Dependencies](#dependencies)
 * [API Components](#api-components)
     * Smartcar()
     * [void goForward()](#void-goforward)
-    * [void goForward(int centimeters)](#void-goforward-int-centimeters)
-    * void goBackward()
-    * void goBackward(int centimeters)
-    * void turnFrontRight()
-    * void turnFrontLeft()
-    * void turnBackRight()
-    * void turnBackLeft()
-    * void rotateClockwise()
-    * void rotateClockwise(int degrees)
-    * void rotateCounterClockwise()
-    * void rotateCounterClockwise(int degrees)
-    * void stop()
-    * void setLeftMotorsDirection(int direction)
-    * void setRightMotorsDirection(int direction)
-    * void setLeftMotorsSpeed(int speed)
-    * void setRightMotorsSpeed (int speed)
+    * [void goForward(int centimeters)](#void-goforwardint-centimeters)
+    * [void goBackward()](#void-gobackward)
+    * [void goBackward(int centimeters)](#void-gobackwardint-centimeters)
+    * [void stop()](#void-stop)
+    * [void turnFrontRight()](#void-turnfrontright)
+    * [void turnFrontLeft()](#void-turnfrontleft)
+    * [void turnBackRight()](#void-turnbackright)
+    * [void turnBackLeft()](#void-turnbackleft)
+    * [void rotateClockwise()](#void-rotateclockwise)
+    * [void rotateClockwise(int degrees)](#void-rotateclockwiseint-degrees)
+    * [void rotateCounterClockwise()](#void-rotatecounterclockwise)
+    * [void rotateCounterClockwise(int degrees)](#void-rotatecounterclockwiseint-degrees)
+    * [void setLeftMotorsDirection(int direction)](#void-setleftmotorsdirectionint-direction)
+    * [void setRightMotorsDirection(int direction)](#void-setrightmotorsdirectionint-direction)
+    * [void setLeftMotorsSpeed(int speed)](#void-setleftmotorsspeedint-speed)
+    * [void setRightMotorsSpeed (int speed)](#void-setrightmotorsspeed-int-speed)
 
 ## Dependencies
 In order to start using the Smartcar Core library in your Arduino sketch, you have to include the Smartcar Core library as well as the Adafruit Motor Shield library. You do that in the standard C way, by using the `#include` statements like this:
