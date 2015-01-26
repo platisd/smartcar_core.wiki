@@ -132,7 +132,7 @@ The Smartcar will rotate counter-clockwise at the default speed for the specifie
     simeon.rotateCounterClockwise(90);
 
 ### void setLeftMotorsDirection(int direction)
-The direction of left-side motors is set. If motors are already moving at a specific speed, then only the direction changes. The motors can also be set to stop moving, which is the equivalent of setting their speed to 0. The suggested arguments are
+Specify the direction of left-side motors. If motors are already moving at a specific speed, then only the direction changes. The motors can also be set to stop moving, which is the equivalent of setting their speed to 0. The initial state of the motors is set to `RELEASE`. The suggested arguments are
 * `FORWARD` to set the spinning direction, of the said motors, towards the front end of the car
 * `BACKWARD` to set the spinning direction, of the said motors, towards the read end of the car
 * `RELEASE` to stop the spinning of the said motors (setting direction to `RELEASE` on both sides is equivalent to `stop()`)
@@ -146,5 +146,33 @@ The direction of left-side motors is set. If motors are already moving at a spec
     simeon.setLeftMotorsDirection(RELEASE);
 
 ### void setRightMotorsDirection(int direction)
+Specify the direction of right-side motors. If motors are already moving at a specific speed, then only the direction changes. The motors can also be set to stop moving, which is the equivalent of setting their speed to 0. The initial state of the motors is set to `RELEASE`. The suggested arguments are
+* `FORWARD` to set the spinning direction, of the said motors, towards the front end of the car
+* `BACKWARD` to set the spinning direction, of the said motors, towards the read end of the car
+* `RELEASE` to stop the spinning of the said motors (setting direction to `RELEASE` on both sides is equivalent to `stop()`)
+
+**Example**
+
+    simeon.setRightMotorsDirection(FORWARD);
+
+    simeon.setRightMotorsDirection(BACKWARD);
+
+    simeon.setRightMotorsDirection(RELEASE);
+
 ### void setLeftMotorsSpeed(int speed)
+Specify the speed of the left-side motors. If the direction of the motors is already set, then the car will move towards the set direction. If the direction of the motors is set to `RELEASE` then setting the speed will not force the car to move, until a direction has been specified. Setting the speed to 0 has a similar result to setting the motors direction to `RELEASE`. The argument should be a positive integer from 0 to 255.
+
+**Example**
+
+    simeon.setLeftMotorsSpeed(0);
+    simeon.setLeftMotorsSpeed(150);
+    simeon.setLeftMotorsSpeed(255);
+
 ### void setRightMotorsSpeed (int speed)
+Specify the speed of the right-side motors. If the direction of the motors is already set, then the car will move towards the set direction. If the direction of the motors is set to `RELEASE` then setting the speed will not force the car to move, until a direction has been specified. Setting the speed to 0 has a similar result to setting the motors direction to `RELEASE`. The argument should be a positive integer from 0 to 255.
+
+**Example**
+
+    simeon.setRightMotorsSpeed(0);
+    simeon.setRightMotorsSpeed(150);
+    simeon.setRightMotorsSpeed(255);
