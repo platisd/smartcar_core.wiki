@@ -1,7 +1,7 @@
 # API documentation
 
 ## Introduction
-Here you can find the Smartcar Core API documentation that will allow you to use the Smartcar Core library in order to easily control the Smartcar. You can find the various accessible API components as well as usage examples.
+Here you can find the Smartcar Core API documentation that will allow you to use the Smartcar Core library in order to easily control the Smartcar. You can find the various accessible API components as well as usage examples. If you want to review how these components are used in a common sketch, please refer to the [Example sketches](https://github.com/platisd/smartcar_core/wiki/Example-sketches) section.
 
 ## Contents
 * [Dependencies](#dependencies)
