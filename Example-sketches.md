@@ -8,7 +8,7 @@ Here some typical cases of the library usage will be demonstrated. Feel free to 
 * Basic automated movements
 
 ### Basic Bluetooth control
-`#include <AFMotor.h>
+#include <AFMotor.h>
 #include <Smartcar.h>
 #include <SoftwareSerial.h>
 
@@ -62,5 +62,5 @@ void handleInput(){
       bob.stop();
     }
   }  
-}`
+}
 ### Basic automated movements
