@@ -41,7 +41,7 @@ The constructor of a Smartcar instance. You have to instantiate a Smartcar in or
 
     Smartcar simeon;
 
-### void goForward()|#goforward
+### void goForward()
 Keep driving the Smartcar forward at the default speed. Driving forward means that all motors are spinning towards the front of the car, at the same (default in this case) speed.
 
 **Example**
