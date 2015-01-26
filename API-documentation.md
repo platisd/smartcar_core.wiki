@@ -7,6 +7,24 @@ Here you can find the Smartcar Core API documentation that will allow you to use
 * Dependencies
 * API Components
     * Smartcar();
+    * Smartcar();
+    * void goForward();
+    * void goForward(int centimeters);
+    * void goBackward();
+    * void goBackward(int centimeters);
+    * void turnFrontRight();
+    * void turnFrontLeft();
+    * void turnBackRight();
+    * void turnBackLeft();
+    * void rotateClockwise();
+    * void rotateClockwise(int degrees);
+    * void rotateCounterClockwise();
+    * void rotateCounterClockwise(int degrees);
+    * void stop();
+    * void setLeftMotorsDirection(int direction);
+    * void setRightMotorsDirection(int direction);
+    * void setLeftMotorsSpeed(int speed);
+    * void setRightMotorsSpeed (int speed);
 
 ## Dependencies
 In order to start using the Smartcar Core library in your Arduino sketch, you have to include the Smartcar Core library as well as the Adafruit Motor Shield library. You do that in the standard C way, by using the `#include` statements like this:
