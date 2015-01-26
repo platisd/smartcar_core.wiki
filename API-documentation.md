@@ -132,6 +132,16 @@ The Smartcar will rotate counter-clockwise at the default speed for the specifie
     simeon.rotateCounterClockwise(90);
 
 ### void setLeftMotorsDirection(int direction)
+The direction of left-side motors is set. If motors are already moving at a specific speed, then only the direction changes. The motors can also be set to stop moving, which is the equivalent of setting their speed to 0. The suggested arguments are
+* `FORWARD` to set the spinning direction, of the said motors, towards the front end of the car
+* `BACKWARD` to set the spinning direction, of the said motors, towards the read end of the car
+* `RELEASE` to stop the spinning of the said motors (setting direction to `RELEASE` on both sides is equivalent to `stop()`)
+
+**Example**
+    simeon.setLeftMotorsDirection(FORWARD);
+    simeon.setLeftMotorsDirection(BACKWARD);
+    simeon.setLeftMotorsDirection(RELEASE);
+
 ### void setRightMotorsDirection(int direction)
 ### void setLeftMotorsSpeed(int speed)
 ### void setRightMotorsSpeed (int speed)
