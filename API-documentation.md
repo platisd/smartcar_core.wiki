@@ -9,10 +9,14 @@ In order to start using the Smartcar Core library in your Arduino sketch, you ha
     #include <AFMotor.h>
     #include <Smartcar.h>
 
-This two lines have to be written by you every time if you want to use the library.
+These two lines have to be written by you every time if you want to use the library.
 
 ## API components
 ### Smartcar();
+The constructor of a Smartcar instance. You have to instantiate a Smartcar in order to be able to control it.
+**Example**
+    Smartcar simeon;
+
 ### void goForward();
 ### void goForward(int centimeters);
 ### void goBackward();
