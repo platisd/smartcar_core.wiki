@@ -6,7 +6,7 @@ Here you can find the Smartcar Core API documentation that will allow you to use
 ## Contents
 * [Dependencies](#dependencies)
 * [API Components](#api-components)
-    * Smartcar()
+    * [Smartcar()](#smartcar)
     * [void goForward()](#void-goforward)
     * [void goForward(int centimeters)](#void-goforwardint-centimeters)
     * [void goBackward()](#void-gobackward)
