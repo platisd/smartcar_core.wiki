@@ -6,6 +6,8 @@ Here you will find all the appropriate documentation you need to get you going w
 ## Contents
 
 * Start-up guide
-* API documentation
+* [API documentation]
 * Hardware schematics
 * Modify the API
+
+[API documentation]:API-documentation
