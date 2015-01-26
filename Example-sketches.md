@@ -10,6 +10,7 @@ Here some typical cases of the library usage will be demonstrated. Feel free to 
 ###Basic Bluetooth control
 ```arduino
 #include <AFMotor.h>
+#include <Wire.h>
 #include <Smartcar.h>
 #include <SoftwareSerial.h>
 
@@ -66,3 +67,25 @@ void handleInput(){
 }
 ```
 ###Basic automated movements
+```arduino
+#include <AFMotor.h>
+#include <Smartcar.h>
+#include <Wire.h>
+
+Smartcar elsa;
+
+void setup() {
+    elsa.goForward(60);
+    elsa.rotateClockwise(90);
+    elsa.goForward(60);
+    rotateCounterClockwise(90);
+    elsa.goBackward(60);
+    rotateCounterClockwise(90);
+    elsa.goForward(60);
+    rotateCounterClockwise(270);
+}
+
+void loop() {
+}
+
+```
