@@ -1,5 +1,3 @@
-# Example sketches
-
 ## Introduction
 Here some typical cases of the library usage will be demonstrated. Feel free to use and adjust them at your own will. These examples are also included in the Smartcar Core library, under the /examples folder.
 
