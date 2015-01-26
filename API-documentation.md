@@ -42,15 +42,33 @@ The constructor of a Smartcar instance. You have to instantiate a Smartcar in or
     Smartcar simeon;
 
 ### void goForward()
-Drive the Smartcar forward at the default speed. Driving forward means that all motors are rotating towards the same direction at the same (default in this case) speed.
+Drive the Smartcar forward at the default speed. Driving forward means that all motors are spinning towards the front of the car, at the same (default in this case) speed.
 
 **Example**
 
     simeon.goForward();
 
 ### void goForward(int centimeters)
+Drive the Smartcar forward at the default speed until for the specified distance. When the Smartcar has traveled the specified distance in centimeters, it will stop. The argument should be in centimeters and a positive integer. Keep in mind that the Smartcar will not actually lock the motors, halting the Smartcar immediately, but will merely stop spinning them. This means that the car might drift for a couple centimeters after "stopping".
+
+**Example**
+
+    simeon.goForward(100); //drive 1 meter forward
+
 ### void goBackward()
+Drive the Smartcar backward at the default speed. Driving backward means that all motors are spinning towards the front of the car, at the same (default in this case) speed.
+
+**Example**
+
+    simeon.goBackward();
+
 ### void goBackward(int centimeters)
+Drive the Smartcar backward at the default speed until for the specified distance. When the Smartcar has traveled the specified distance in centimeters, it will stop. The argument should be in centimeters and a positive integer. Keep in mind that the Smartcar will not actually lock the motors, halting the Smartcar immediately, but will merely stop spinning them. This means that the car might drift for a couple centimeters after "stopping".
+
+**Example**
+
+    simeon.goBackward(100); //drive 1 meter backward
+
 ### void turnFrontRight()
 ### void turnFrontLeft()
 ### void turnBackRight()
