@@ -35,14 +35,14 @@ These two lines have to be written by you every time if you want to use the libr
 
 ## API components
 ### Smartcar()
-The constructor of a Smartcar instance. You have to instantiate a Smartcar in order to be able to control it. You should do this _before_ your `setup()` function in order for the instance variable to be globally accessible in your sketch.
+The constructor of a Smartcar instance. You have to instantiate a Smartcar in order to be able to control it. You should do this _before_ your `void setup()` function in order for the instance variable to be globally accessible in your sketch.
 
 **Example**
 
     Smartcar simeon;
 
 ### void goForward()
-Drive the Smartcar forward at the default speed. Driving forward means that all motors are spinning towards the front of the car, at the same (default in this case) speed.
+Keep driving the Smartcar forward at the default speed. Driving forward means that all motors are spinning towards the front of the car, at the same (default in this case) speed.
 
 **Example**
 
@@ -56,7 +56,7 @@ Drive the Smartcar forward at the default speed until for the specified distance
     simeon.goForward(100); //drive 1 meter forward
 
 ### void goBackward()
-Drive the Smartcar backward at the default speed. Driving backward means that all motors are spinning towards the front of the car, at the same (default in this case) speed.
+Keep driving the Smartcar backward at the default speed. Driving backward means that all motors are spinning towards the front of the car, at the same (default in this case) speed.
 
 **Example**
 
@@ -69,15 +69,68 @@ Drive the Smartcar backward at the default speed until for the specified distanc
 
     simeon.goBackward(100); //drive 1 meter backward
 
-### void turnFrontRight()
-### void turnFrontLeft()
-### void turnBackRight()
-### void turnBackLeft()
-### void rotateClockwise()
-### void rotateClockwise(int degrees)
-### void rotateCounterClockwise()
-### void rotateCounterClockwise(int degrees)
 ### void stop()
+Stop the car. This is achieved not providing additional spin to the motors. This function does not the completely immobilize the motors, due to hardware limitations. Always keep in mind that the Smartcar will not actually lock the motors, halting the Smartcar immediately, but will merely stop spinning them. This means that the car might drift for a couple centimeters after "stopping". If you want to avoid drifting, try to move towards the opposite direction for a few centimeters.
+**Example**
+
+    simeon.stop();
+
+### void turnFrontRight()
+The Smartcar will keep performing a fixed-angle, steep turn to the right, while driving towards the front at the default speed. This will be achieved by decreasing the speed of the right side motors and increasing the speed of the left side ones.
+
+**Example**
+
+    simeon.turnFrontRight();
+
+### void turnFrontLeft()
+The Smartcar will keep performing a fixed-angle, steep turn to the left, while driving towards the front at the default speed. This will be achieved by decreasing the speed of the left side motors and increasing the speed of the right side ones.
+
+**Example**
+
+    simeon.turnFrontRight();
+
+### void turnBackRight()
+The Smartcar will keep performing a fixed-angle, steep turn to the right, while driving towards the back at the default speed. This will be achieved by decreasing the speed of the right side motors and increasing the speed of the left side ones.
+
+**Example**
+
+    simeon.turnFrontRight();
+
+### void turnBackLeft()
+The Smartcar will keep performing a fixed-angle, steep turn to the left, while driving towards the back at the default speed. This will be achieved by decreasing the speed of the left side motors and increasing the speed of the right side ones.
+
+**Example**
+
+    simeon.turnFrontRight();
+
+### void rotateClockwise()
+The Smartcar will keep rotating clockwise at the default speed. This is achieved by the left side motors spinning towards the front, while the right side ones towards the back.
+
+**Example**
+
+    simeon.rotateClockwise();
+
+### void rotateClockwise(int degrees)
+The Smartcar will rotate clockwise at the default speed for the specified degrees. This is achieved by the left side motors spinning towards the front, while the right side ones towards the back, until the on-board magnetometer sensor detects the intended change in orientation. The argument has to be a positive integer.
+
+**Example**
+
+    simeon.rotateClockwise(90);
+
+### void rotateCounterClockwise()
+The Smartcar will keep rotating counter-clockwise at the default speed. This is achieved by the right side motors spinning towards the front, while the left side ones towards the back.
+
+**Example**
+
+    simeon.rotateCounterClockwise();
+
+### void rotateCounterClockwise(int degrees)
+The Smartcar will rotate counter-clockwise at the default speed for the specified degrees. This is achieved by the right side motors spinning towards the front, while the left side ones towards the back, until the on-board magnetometer sensor detects the intended change in orientation. The argument has to be a positive integer.
+
+**Example**
+
+    simeon.rotateCounterClockwise(90);
+
 ### void setLeftMotorsDirection(int direction)
 ### void setRightMotorsDirection(int direction)
 ### void setLeftMotorsSpeed(int speed)
