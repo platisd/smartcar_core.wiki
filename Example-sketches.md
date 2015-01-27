@@ -80,11 +80,11 @@ void setup() {
     elsa.goForward(60);
     elsa.rotateClockwise(90);
     elsa.goForward(60);
-    rotateCounterClockwise(90);
+    elsa.rotateCounterClockwise(90);
     elsa.goBackward(60);
-    rotateCounterClockwise(90);
+    elsa.rotateCounterClockwise(90);
     elsa.goForward(60);
-    rotateCounterClockwise(270);
+    elsa.rotateCounterClockwise(270);
 }
 
 void loop() {
