@@ -61,7 +61,6 @@ void handleInput(){
     }
   }  
 }
-
 ```
 ###Basic automated movements
 In this example the basic automated movements are illustrated, by a Smartcar instance which we call `elsa`, such as moving specified distances and rotating user defined angles. If everything works as expected, the Smartcar will travel around a 60 centimeter square and finish at its initial position.
@@ -88,5 +87,4 @@ void setup() {
 
 void loop() {
 }
-
 ```
