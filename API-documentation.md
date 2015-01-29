@@ -5,6 +5,7 @@ Here you can find the Smartcar Core API documentation that will allow you to use
 * [Dependencies](#dependencies)
 * [API Components](#api-components)
     * [Smartcar()](#smartcar)
+    * [void begin()](#void-begin)
     * [void goForward()](#void-goforward)
     * [void goForward(int centimeters)](#void-goforwardint-centimeters)
     * [void goBackward()](#void-gobackward)
@@ -39,6 +40,15 @@ The constructor of a Smartcar instance. You have to instantiate a Smartcar in or
 **Example**
 
     Smartcar simeon;
+
+### void begin()
+Always use this function in the `void setup()` in order to initialize the car. This function initializes the motors and the magnetometer, therefore is crucial to the total functionality of the Smartcar.
+
+**Example**
+
+    void setup(){
+        simeon.begin();
+    }
 
 ### void goForward()
 Keep driving the Smartcar forward at the default speed. Driving forward means that all motors are spinning towards the front of the car, at the same (default in this case) speed.
