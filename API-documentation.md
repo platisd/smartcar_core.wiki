@@ -25,13 +25,14 @@ Here you can find the Smartcar Core API documentation that will allow you to use
     * [void setRightMotorsSpeed (int speed)](#void-setrightmotorsspeed-int-speed)
 
 ## Dependencies
-In order to start using the Smartcar Core library in your Arduino sketch, you have to include the _Smartcar Core_ library, the _Wire_ library, as well as the [Adafruit Motor Shield library](https://github.com/adafruit/Adafruit-Motor-Shield-library). This is necessary  due to the fact that the _Smartcar Core_ library uses the one by _Adafruit_, in order to utilize the motor shield. Moreover, the _Wire_ library, is used for the _I2C connection_ with the _magnetometer_ that helps us calculate orientation. You can achieve that in the _standard C_ way, by using the `#include` statements like this:
+In order to start using the Smartcar Core library in your Arduino sketch, you have to include the _Smartcar Core_ library, the _Wire_ library, the _HMC5883L_ library as well as the Adafruit Motor Shield library. This is necessary  due to the fact that the _Smartcar Core_ library uses the one by _Adafruit_, in order to utilize the motor shield. Moreover, the _Wire_ library, is used for the _I2C connection_ with the magnetometer that helps us calculate orientation and the _HMC5883L_ library facilitates the interpretation of magnetometer data. You can achieve that in the _standard C_ way, by using the `#include` statements like this:
 
     #include <AFMotor.h>
-    #include <Wire.h>
     #include <Smartcar.h>
+    #include <Wire.h>
+    #include <HMC5883L.h>
 
-These two lines have to be written by you every time if you want to use the library.
+These four lines have to be written by you **every** time if you want to use the library.
 
 ## API components
 ### Smartcar()
@@ -121,7 +122,7 @@ The Smartcar will keep rotating clockwise at the default speed. This is achieved
     simeon.rotateClockwise();
 
 ### void rotateClockwise(int degrees)
-The Smartcar will rotate clockwise at the default speed for the specified degrees. This is achieved by the left side motors spinning towards the front, while the right side ones towards the back, until the on-board magnetometer sensor detects the intended change in orientation. The argument has to be a positive integer.
+The Smartcar will rotate clockwise at the default speed for the specified degrees. This is achieved by the left side motors spinning towards the front, while the right side ones towards the back, until the on-board magnetometer sensor detects the intended change in orientation. The argument has to be a positive integer between 1 and 359.
 
 **Example**
 
@@ -135,7 +136,7 @@ The Smartcar will keep rotating counter-clockwise at the default speed. This is 
     simeon.rotateCounterClockwise();
 
 ### void rotateCounterClockwise(int degrees)
-The Smartcar will rotate counter-clockwise at the default speed for the specified degrees. This is achieved by the right side motors spinning towards the front, while the left side ones towards the back, until the on-board magnetometer sensor detects the intended change in orientation. The argument has to be a positive integer.
+The Smartcar will rotate counter-clockwise at the default speed for the specified degrees. This is achieved by the right side motors spinning towards the front, while the left side ones towards the back, until the on-board magnetometer sensor detects the intended change in orientation. The argument has to be a positive integer between 1 and 359.
 
 **Example**
 
