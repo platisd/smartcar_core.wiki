@@ -32,7 +32,7 @@ In order to start using the Smartcar Core library in your Arduino sketch, you ha
     #include <Wire.h>
     #include <HMC5883L.h>
 
-These four lines have to be written by you **every** time if you want to use the Smartcar library without problems.
+These four lines are suggested to be written **every** time, if you want to use the Smartcar library without problems.
 
 ## API components
 ### Smartcar()
