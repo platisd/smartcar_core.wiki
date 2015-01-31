@@ -7,7 +7,7 @@ Here some typical cases of the library usage will be demonstrated. Feel free to 
 * [Basic automated movements](#basic-automated-movements)
 
 ###Bare Minimum
-This example illustrates the minimum code that the user needs, in order to start working with the Smartcar Core library. It is inspired by the [Arduino BareMinimum](http://arduino.cc/en/Tutorial/BareMinimum) sketch. In other words, you need _at least_ this code in order to use the library.
+This example illustrates the minimum code that the user needs, in order to start working with the Smartcar Core library. It is inspired by the [Arduino BareMinimum](http://arduino.cc/en/Tutorial/BareMinimum) sketch. In other words, you need _at least_ this code in order to use the library. First you include the appropriate libraries, then instantiate a Smartcar (or just _name your Smartcar_, if you are not familiar with what _instantiating_ is), here `simeon`. Then, in the `void setup()` you initialize or "start" your car, by typing your car's name and then `.begin();`. If your car is called `simeon` then `simeon.begin()`. Whatever you write in the `void setup()` function, will get executed *first* and *only once* every time the Arduino on your car boots up. Finally there is the `void loop()` where everything you include in there, will keep being executed as long as the Arduino on your car is turned on.
 
 ```arduino
 #include <AFMotor.h>
