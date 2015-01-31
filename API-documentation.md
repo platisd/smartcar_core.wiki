@@ -78,7 +78,7 @@ Drive the Smartcar forward at the default speed until for the specified distance
     simeon.goForward(100); //drive 1 meter forward
 
 ### void goBackward()
-Keep driving the Smartcar backward at the default speed. Driving backward means that all motors are spinning towards the front of the car, at the same (default in this case) speed.
+Keep driving the Smartcar backward at the default speed. Driving backward means that all motors are spinning towards the rear of the car, at the same (default in this case) speed.
 
 **Example**
 
@@ -157,7 +157,7 @@ The Smartcar will rotate counter-clockwise at the default speed for the specifie
 ### void setLeftMotorsDirection(int direction)
 Specify the direction of left-side motors. If motors are already moving at a specific speed, then only the direction changes. The motors can also be set to stop moving, which is the equivalent of setting their speed to 0. The initial state of the motors is set to `RELEASE`. The suggested arguments are
 * `FORWARD` to set the spinning direction, of the said motors, towards the front end of the car
-* `BACKWARD` to set the spinning direction, of the said motors, towards the read end of the car
+* `BACKWARD` to set the spinning direction, of the said motors, towards the rear end of the car
 * `RELEASE` to stop the spinning of the said motors (setting direction to `RELEASE` on both sides is equivalent to `stop()`)
 
 **Example**
@@ -171,7 +171,7 @@ Specify the direction of left-side motors. If motors are already moving at a spe
 ### void setRightMotorsDirection(int direction)
 Specify the direction of right-side motors. If motors are already moving at a specific speed, then only the direction changes. The motors can also be set to stop moving, which is the equivalent of setting their speed to 0. The initial state of the motors is set to `RELEASE`. The suggested arguments are
 * `FORWARD` to set the spinning direction, of the said motors, towards the front end of the car
-* `BACKWARD` to set the spinning direction, of the said motors, towards the read end of the car
+* `BACKWARD` to set the spinning direction, of the said motors, towards the rear end of the car
 * `RELEASE` to stop the spinning of the said motors (setting direction to `RELEASE` on both sides is equivalent to `stop()`)
 
 **Example**
