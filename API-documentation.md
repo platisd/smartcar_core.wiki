@@ -36,11 +36,23 @@ These four lines are suggested to be written **every** time, order does not matt
 
 ## API components
 ### Smartcar()
-The constructor of a Smartcar instance. You have to instantiate a Smartcar in order to be able to control it. You should do this _before_ your `void setup()` function in order for the instance variable to be globally accessible in your sketch.
+The constructor of a Smartcar instance. You have to _instantiate_ a Smartcar in order to be able to control it. You should do this _before_ your `void setup()` function in order for the instance variable to be globally accessible in your sketch and after the include statements.
 
 **Example**
 
+    #include <AFMotor.h>
+    #include <Smartcar.h>
+    #include <Wire.h>
+    #include <HMC5883L.h>
+    
     Smartcar simeon;
+    
+    void setup(){
+    /* your setup code */
+    }
+    void loop(){
+    /* your main loop code */
+    }
 
 ### void begin()
 Always use this function in the `void setup()` in order to initialize the car. This function initializes the motors and the magnetometer, therefore is crucial to the total functionality of the Smartcar.
