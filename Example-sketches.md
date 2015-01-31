@@ -5,8 +5,27 @@ Here some typical cases of the library usage will be demonstrated. Feel free to 
 * [Bare Minimum](#bare-minimum)
 * [Basic Bluetooth control](#basic-bluetooth-control)
 * [Basic automated movements](#basic-automated-movements)
+
 ###Bare minimum
-This example illustrates the minimum code that the user needs, in order to work with the Smartcar Core library. It is inspired by the [Arduino BareMinimum](http://arduino.cc/en/Tutorial/BareMinimum) sketch
+This example illustrates the minimum code that the user needs, in order to start working with the Smartcar Core library. It is inspired by the [Arduino BareMinimum](http://arduino.cc/en/Tutorial/BareMinimum) sketch. In other words, you need _at least_ this code in order to use the library.
+
+```arduino
+#include <AFMotor.h>
+#include <Smartcar.h>
+#include <Wire.h>
+#include <HMC5883L.h>
+
+Smartcar simeon;
+
+void setup(){
+  simeon.begin();
+  /* put your setup code here to run once */
+}
+void loop(){
+  /* your main loop code here to run repeatedly */
+}
+```
+
 ###Basic Bluetooth control
 In this example, we manually control the car, which we have initialized and named `bob` through an inexpensive Bluetooth module connected to pins 50 and 51. The commands are only one character long, thus no iteration over the Bluetooth data is necessary when they are available. The SoftwareSerial connection is initialized in the `void setup()` function and then in the `void loop()` we just keep checking for available input with the `void handleInput()` and act accordingly.
 
