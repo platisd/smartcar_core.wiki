@@ -43,8 +43,8 @@ SoftwareSerial bluetooth(50,51); // RX, TX
 Smartcar bob;
 
 void setup() {
-  bluetooth.begin(9600);
   bob.begin();
+  bluetooth.begin(9600);
 }
 
 void loop() {
