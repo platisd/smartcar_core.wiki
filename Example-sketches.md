@@ -6,7 +6,7 @@ Here some typical cases of the library usage will be demonstrated. Feel free to 
 * [Basic Bluetooth control](#basic-bluetooth-control)
 * [Basic automated movements](#basic-automated-movements)
 
-###Bare minimum
+###Bare Minimum
 This example illustrates the minimum code that the user needs, in order to start working with the Smartcar Core library. It is inspired by the [Arduino BareMinimum](http://arduino.cc/en/Tutorial/BareMinimum) sketch. In other words, you need _at least_ this code in order to use the library.
 
 ```arduino
