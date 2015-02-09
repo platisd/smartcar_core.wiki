@@ -16,7 +16,9 @@ In this page you will find all the necessary resources and information that will
 Check this very well written guide by the official Arduino website: [Getting Started with Arduino on Windows](http://arduino.cc/en/guide/windows)
 
 ### Macintosh
+Check this very well written guide by the official Arduino website: [Getting Started with Arduino on Mac OS X](http://arduino.cc/en/Guide/MacOSX)
 
-### Linux
+### Linux (Ubuntu)
+Download the latest build from the [official Downloads page](http://arduino.cc/en/Main/Software). It should work out of the box or follow the official guide: [Install Arduino on Ubuntu Linux](http://playground.arduino.cc/Linux/Ubuntu)
 
 ##Get dependencies
