@@ -5,12 +5,13 @@ Here you will find all the appropriate documentation you need to get you going w
 
 ## Contents
 
-* Start-up guide
+* [Start-up guide]
 * [API documentation]
 * [Example sketches]
 * Hardware schematics
 * Library documentation
 * How to extend or modify the API
 
+[Start-up guide]:Start-up-guide
 [API documentation]:API-documentation
 [Example sketches]:Example-sketches
