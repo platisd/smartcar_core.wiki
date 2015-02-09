@@ -1,14 +1,22 @@
 ## Introduction
 In this page you will find all the necessary resources and information that will enable you to start developing and working with the Smartcar platform.
 
-###Contents
+##Contents
 * Install Arduino IDE
-    * Windows
-    * Macintosh
-    * Linux
+    * [Windows](#windows)
+    * [Macintosh](#macintosh)
+    * [Linux](#linux)
+* Get libraries
 
-###Install Arduino IDE
+
+
+##Install Arduino IDE
 
 ### Windows
+Check this very well written guide by the official Arduino website: [Getting Started with Arduino on Windows](http://arduino.cc/en/guide/windows)
+
 ### Macintosh
+
 ### Linux
+
+##Get libraries
