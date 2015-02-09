@@ -14,10 +14,10 @@ In this page you will find all the necessary resources and information that will
 The Arduino IDE is an open source software that allows the user to easily program the various Arduino boards. There are different ways to upload code into the board, however they are not suggested for beginners and their use will not be covered by this page. The Arduino IDE runs on all major platforms and has a huge developer support.  
 
 ### Windows
-Check this very well written guide by the official Arduino website: [Getting Started with Arduino on Windows](http://arduino.cc/en/guide/windows)
+Check this very well written guide by the official Arduino website: [Getting Started with Arduino on Windows](http://arduino.cc/en/guide/windows). As of Arduino IDE 1.6.0 the board drivers for Windows and Mac come signed, so the installation should be even more seamless.
 
 ### Macintosh
-Check this very well written guide by the official Arduino website: [Getting Started with Arduino on Mac OS X](http://arduino.cc/en/Guide/MacOSX)
+Check this very well written guide by the official Arduino website: [Getting Started with Arduino on Mac OS X](http://arduino.cc/en/Guide/MacOSX). As of Arduino IDE 1.6.0 the board drivers for Windows and Mac come signed, so the installation should be even more seamless.
 
 ### Linux (Ubuntu)
 Download the latest build from the [official Downloads page](http://arduino.cc/en/Main/Software). It should work out of the box. Otherwise, you can always follow the official guide: [Install Arduino on Ubuntu Linux](http://playground.arduino.cc/Linux/Ubuntu). If Arduino IDE can run only as root then open the command terminal and enter `sudo usermod -a -G dialout yourUsername` replacing your username accordingly. If you still have problems, follow this [guide](http://playground.arduino.cc/Linux/All).
