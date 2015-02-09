@@ -5,7 +5,7 @@ In this page you will find all the necessary resources and information that will
 * [Install Arduino IDE](#install-arduino-ide)
     * [Windows](#windows)
     * [Macintosh](#macintosh)
-    * [Linux](#linux)
+    * [Linux](#linux-ubuntu)
 * [Get dependencies](#get-dependencies)
 
 
