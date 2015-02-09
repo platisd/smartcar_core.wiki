@@ -2,11 +2,11 @@
 In this page you will find all the necessary resources and information that will enable you to start developing and working with the Smartcar platform.
 
 ##Contents
-* Install Arduino IDE
+* [Install Arduino IDE](#install-arduino-ide)
     * [Windows](#windows)
     * [Macintosh](#macintosh)
     * [Linux](#linux)
-* Get libraries
+* [Get libraries](#get-libraries)
 
 
 
