@@ -6,7 +6,7 @@ In this page you will find all the necessary resources and information that will
     * [Windows](#windows)
     * [Macintosh](#macintosh)
     * [Linux](#linux)
-* [Get libraries](#get-libraries)
+* [Get dependencies](#get-dependencies)
 
 
 
@@ -19,4 +19,4 @@ Check this very well written guide by the official Arduino website: [Getting Sta
 
 ### Linux
 
-##Get libraries
+##Get dependencies
