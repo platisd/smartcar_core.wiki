@@ -56,7 +56,7 @@ The constructor of a Smartcar instance. You have to _instantiate_ a Smartcar in 
     }
 
 ### void begin()
-Always use this function in the `void setup()` in order to initialize the car. This function initializes the motors and the magnetometer, therefore is crucial to the total functionality of the Smartcar.
+Always use this function **first** in the `void setup()` in order to initialize the car. This function initializes the motors and the gyroscope (I2C), therefore is crucial to the total functionality of the Smartcar.
 
 **Example**
 
@@ -135,7 +135,7 @@ The Smartcar will keep rotating clockwise at the default speed. This is achieved
     simeon.rotateClockwise();
 
 ### void rotateClockwise(int degrees)
-The Smartcar will rotate clockwise at the default speed for the specified degrees. This is achieved by the left side motors spinning towards the front, while the right side ones towards the back, until the on-board magnetometer sensor detects the intended change in orientation. The argument has to be a positive integer between 1 and 359.
+The Smartcar will rotate clockwise at the default speed for the specified degrees. This is achieved by the left side motors spinning towards the front, while the right side ones towards the back, until the on-board gyroscope detects the intended change in orientation. The argument has to be a positive integer between 1 and 359.
 
 **Example**
 
@@ -149,7 +149,7 @@ The Smartcar will keep rotating counter-clockwise at the default speed. This is 
     simeon.rotateCounterClockwise();
 
 ### void rotateCounterClockwise(int degrees)
-The Smartcar will rotate counter-clockwise at the default speed for the specified degrees. This is achieved by the right side motors spinning towards the front, while the left side ones towards the back, until the on-board magnetometer sensor detects the intended change in orientation. The argument has to be a positive integer between 1 and 359.
+The Smartcar will rotate counter-clockwise at the default speed for the specified degrees. This is achieved by the right side motors spinning towards the front, while the left side ones towards the back, until the on-board gyroscope detects the intended change in orientation. The argument has to be a positive integer between 1 and 359.
 
 **Example**
 
