@@ -202,7 +202,7 @@ Specify the speed of the right-side motors. If the direction of the motors is al
     simeon.setRightMotorsSpeed(255);
 
 ### void setAutomationMotorSpeed (int automationSpeed)
-Set the motor speed during the automated tasks of travelling forward or backward at specific distances. Keep in mind that this will only apply to the functions `goForward(int centimeters)` and `goBackward(int centimeters)`. The travelling speed of `goForward()` and `goBackward()` is not affected. You might need this function in order to avoid drift at high speeds and thus increase movement accuracy during automated tasks. Drift occurs due to the fact that dynamic breaking of the car is not possible because of hardware limitations. Additionally, when battery is running low then the default automation motor speed might not be enough, so you will need either to replace the battery or increase the speed. If you do not set this manually, **default value is: 85**.
+Set the motor speed during the automated tasks of travelling forward or backward at user-specified distances. Keep in mind that this will only apply to the functions `goForward(int centimeters)` and `goBackward(int centimeters)`. The travelling speed of `goForward()` and `goBackward()` is not affected. You might need this function in order to avoid drift at high speeds and thus increase movement accuracy during automated tasks. Drift occurs due to the fact that dynamic breaking of the car is not possible because of hardware limitations. Additionally, when battery is running low then the default automation motor speed might not be enough, so you will need either to replace the battery or increase the speed. If you do not set this manually, **default value is: 85**.
 
 **Example**
 
@@ -210,7 +210,7 @@ Set the motor speed during the automated tasks of travelling forward or backward
     simeon.goForward(60);
 
 ### void setAutomationRotationSpeed (int rotationSpeed)
-Set the rotation speed during the automated tasks of rotating clockwise or counter clockwise at specific degrees. Keep in mind that this will only apply to the functions `rotateClockwise(int degrees)` and `rotateCounterClockwise(int degrees)`. The rotation speed of `rotateClockwise()` and `rotateClockwise()` is not affected. You might need this function in order to avoid drift at high speeds and thus increase movement accuracy during automated tasks. Drift occurs due to the fact that dynamic breaking of the car is not possible because of hardware limitations. Additionally, when battery is running low then the default automation rotation speed might not be enough, so you will need either to replace the battery or increase the speed. If you do not set this manually, **default value is: 85**.
+Set the rotation speed during the automated tasks of rotating clockwise or counter clockwise at user-specified degrees. Keep in mind that this will only apply to the functions `rotateClockwise(int degrees)` and `rotateCounterClockwise(int degrees)`. The rotation speed of `rotateClockwise()` and `rotateClockwise()` is not affected. You might need this function in order to avoid drift at high speeds and thus increase movement accuracy during automated tasks. Drift occurs due to the fact that dynamic breaking of the car is not possible because of hardware limitations. Additionally, when battery is running low then the default automation rotation speed might not be enough, so you will need either to replace the battery or increase the speed. If you do not set this manually, **default value is: 85**.
 
 **Example**
 
