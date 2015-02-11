@@ -16,15 +16,15 @@ Here you can find the Smartcar Core API documentation that will allow you to use
     * [void turnBackRight()](#void-turnbackright)
     * [void turnBackLeft()](#void-turnbackleft)
     * [void rotateClockwise()](#void-rotateclockwise)
-    * [void rotateClockwise(int degrees)](#void-rotateclockwiseint-degrees)
+    * [void rotateClockwise (int degrees)](#void-rotateclockwiseint-degrees)
     * [void rotateCounterClockwise()](#void-rotatecounterclockwise)
-    * [void rotateCounterClockwise(int degrees)](#void-rotatecounterclockwiseint-degrees)
-    * [void setLeftMotorsDirection(int direction)](#void-setleftmotorsdirectionint-direction)
-    * [void setRightMotorsDirection(int direction)](#void-setrightmotorsdirectionint-direction)
-    * [void setLeftMotorsSpeed(int speed)](#void-setleftmotorsspeedint-speed)
+    * [void rotateCounterClockwise (int degrees)](#void-rotatecounterclockwiseint-degrees)
+    * [void setLeftMotorsDirection (int direction)](#void-setleftmotorsdirectionint-direction)
+    * [void setRightMotorsDirection (int direction)](#void-setrightmotorsdirectionint-direction)
+    * [void setLeftMotorsSpeed (int speed)](#void-setleftmotorsspeedint-speed)
     * [void setRightMotorsSpeed (int speed)](#void-setrightmotorsspeed-int-speed)
-    * [void setAutomationMotorSpeed(int automationSpeed)](#setAutomationMotorSpeed-int-automationSpeed)
-    * [void setAutomationRotationSpeed(int rotationSpeed)](#setAutomationRotationSpeed-int-rotationSpeed)
+    * [void setAutomationMotorSpeed (int automationSpeed)](#setAutomationMotorSpeed-int-automationSpeed)
+    * [void setAutomationRotationSpeed (int rotationSpeed)](#setAutomationRotationSpeed-int-rotationSpeed)
 
 ## Dependencies
 In order to start using the Smartcar Core library in your Arduino sketch, you have to include the _Smartcar Core_ library, the _Wire_ library as well as the Adafruit Motor Shield library. The additional inclusions are necessary  due to the fact that the _Smartcar Core_ library uses the one by _Adafruit_, in order to utilize the motor shield. Moreover, the _Wire_ library, is used for the _I2C connection_ with the gyroscope that helps us calculate angular velocity and therefore angular displacement. You can achieve that in the _standard C_ way, by using the `#include` statements like this:
@@ -201,6 +201,6 @@ Specify the speed of the right-side motors. If the direction of the motors is al
     simeon.setRightMotorsSpeed(150);
     simeon.setRightMotorsSpeed(255);
 
-### void setAutomationMotorSpeed(int automationSpeed)
+### void setAutomationMotorSpeed (int automationSpeed)
 
-### void setAutomationRotationSpeed(int rotationSpeed)
+### void setAutomationRotationSpeed (int rotationSpeed)
