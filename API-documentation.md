@@ -25,12 +25,11 @@ Here you can find the Smartcar Core API documentation that will allow you to use
     * [void setRightMotorsSpeed (int speed)](#void-setrightmotorsspeed-int-speed)
 
 ## Dependencies
-In order to start using the Smartcar Core library in your Arduino sketch, you have to include the _Smartcar Core_ library, the _Wire_ library, the _HMC5883L_ library as well as the Adafruit Motor Shield library. This is necessary  due to the fact that the _Smartcar Core_ library uses the one by _Adafruit_, in order to utilize the motor shield. Moreover, the _Wire_ library, is used for the _I2C connection_ with the magnetometer that helps us calculate orientation and the _HMC5883L_ library facilitates the interpretation of magnetometer data. You can achieve that in the _standard C_ way, by using the `#include` statements like this:
+In order to start using the Smartcar Core library in your Arduino sketch, you have to include the _Smartcar Core_ library, the _Wire_ library as well as the Adafruit Motor Shield library. The additional inclusions are necessary  due to the fact that the _Smartcar Core_ library uses the one by _Adafruit_, in order to utilize the motor shield. Moreover, the _Wire_ library, is used for the _I2C connection_ with the gyroscope that helps us calculate angular velocity and therefore angular displacement. You can achieve that in the _standard C_ way, by using the `#include` statements like this:
 
     #include <AFMotor.h>
     #include <Smartcar.h>
     #include <Wire.h>
-    #include <HMC5883L.h>
 
 These four lines are suggested to be written **every** time, order does not matter, if you want to use the Smartcar library reliably.
 
