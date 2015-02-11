@@ -207,6 +207,7 @@ Set the motor speed during the automated tasks of travelling forward or backward
 **Example**
 
     simeon.setAutomationMotorSpeed(100);
+    simeon.goForward(60);
 
 ### void setAutomationRotationSpeed (int rotationSpeed)
 Set the rotation speed during the automated tasks of rotating clockwise or counter clockwise at specific degrees. Keep in mind that this will only apply to the functions `rotateClockwise(int degrees)` and `rotateCounterClockwise(int degrees)`. The rotation speed of `rotateClockwise()` and `rotateClockwise()` is not affected. You might need this function in order to avoid drift at high speeds and thus increase movement accuracy during automated tasks. Drift occurs due to the fact that dynamic breaking of the car is not possible because of hardware limitations. Additionally, when battery is running low then the default automation rotation speed might not be enough, so you will need either to replace the battery or increase the speed. If you do not set this manually, default value is: _85_.
@@ -214,3 +215,4 @@ Set the rotation speed during the automated tasks of rotating clockwise or count
 **Example**
 
     simeon.setAutomationRotationSpeed(70);
+    simeon.rotateClockwise(120);
