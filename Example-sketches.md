@@ -15,7 +15,6 @@ First you have to include the appropriate libraries, then instantiate a Smartcar
 #include <AFMotor.h>
 #include <Smartcar.h>
 #include <Wire.h>
-#include <HMC5883L.h>
 
 Smartcar simeon;
 
@@ -35,7 +34,6 @@ In this example, we manually control the car, which we have initialized and name
 #include <AFMotor.h>
 #include <Smartcar.h>
 #include <Wire.h>
-#include <HMC5883L.h>
 #include <SoftwareSerial.h>
 
 SoftwareSerial bluetooth(50,51); // RX, TX
@@ -92,7 +90,6 @@ In this example the basic automated movements are illustrated, by a Smartcar ins
 #include <AFMotor.h>
 #include <Smartcar.h>
 #include <Wire.h>
-#include <HMC5883L.h>
 
 Smartcar elsa;
 
