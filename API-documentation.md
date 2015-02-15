@@ -93,7 +93,7 @@ Drive the Smartcar backward at the default speed until for the specified distanc
     simeon.goBackward(100); //drive 1 meter backward
 
 ### void stop()
-Stop the car. This is achieved not providing additional spin to the motors. This function does not the completely immobilize the motors, due to hardware limitations. Always keep in mind that the Smartcar will not actually lock the motors, halting the Smartcar immediately, but will merely stop spinning them. This means that the car might drift for a couple centimeters after "stopping". If you want to avoid drifting, try to move towards the opposite direction for a few centimeters.
+Stop the car. This is achieved by not providing additional spin to the motors. This function does not the completely immobilize the motors, due to hardware limitations. Always keep in mind that the Smartcar will not actually lock the motors, halting the Smartcar immediately, but will merely stop spinning them. This means that the car might drift for a couple centimeters after "stopping". If you want to avoid drifting, try to move towards the opposite direction for a few centimeters.
 
 **Example**
 
