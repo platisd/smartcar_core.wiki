@@ -13,16 +13,23 @@ The most major dependency of his library is on the Arduino development board. Mo
 
 * **Motor shield**
 
-The library in its current state, is assuming that an Adafruit Motor Shield (v.1) is attached to an Arduino Mega and therefore uses the [Adafruit Motor shield library](https://github.com/platisd/Adafruit-Motor-Shield-library) to control the motors. Other shields or just plain h-bridges could be used, however that would require the re-implementation of the various methods that control the motors of the car, namely the `void setLeftDirectionAndSpeed(int direction, int speed)` and `void setRightDirectionAndSpeed(int direction, int speed)` as well as the constants `FORWARD`, `BACKWARD` and `RELEASE` to be declared.
+The library in its current state, is assuming that an Adafruit Motor Shield (v.1) is attached to an Arduino Mega and therefore uses the [Adafruit Motor shield library](https://github.com/platisd/Adafruit-Motor-Shield-library) to control the motors. Other shields or just plain h-bridges could be used, however that would require the re-implementation of the various private methods that control the motors of the car, namely the `void setLeftDirectionAndSpeed(int direction, int speed)` and `void setRightDirectionAndSpeed(int direction, int speed)` as well as the constants `FORWARD`, `BACKWARD` and `RELEASE` to be declared.
 
 * **Gyroscope**
 
-The library at the moment, uses the L3G4200 gyroscope. Any gyroscope could be used, in theory the same way, however some specific constants that will be mentioned below, will have to be changed.
+The library at the moment, uses the [L3G4200](http://www.st.com/web/en/resource/technical/document/datasheet/CD00265057.pdf) gyroscope that is connected through the I2C ports. Any I2C gyroscope could be used, theoretically the same way, however some specific constants regarding the sensor's sensitivity and sampling rate, that will be mentioned below, will have to be changed. Moreover, if a non I2C gyroscope is deployed, then the `int getGyroValues()`, `int setupL3G4200D(int scale)`, `int readRegister(int deviceAddress, byte address)` ,`void writeRegister(int deviceAddress, byte address, byte val)` private methods will have to be changed.
 
 * **Speed encoder**
 
-The library uses a cheap, simple yet efficient speed encoder that just sends pulses to an interrupt pin. It uses the [LM393](http://www.onsemi.com/pub_link/Collateral/LM393-D.PDF) *Low Offset Voltage Dual Comparator*. All hall sensor speed encoders that operate similarly should be compatible. The only thing that could change is the `PULSES_PER_CENTIMETER` which not only depends on the speed encoder itself, but on the vehicle too. 
+The library uses a cheap, simple yet efficient speed encoder that just sends pulses to an interrupt pin. It uses the [LM393](http://www.onsemi.com/pub_link/Collateral/LM393-D.PDF) *Low Offset Voltage Dual Comparator*. All hall sensor speed encoders that operate similarly should be compatible. The only thing that could change is the `PULSES_PER_CENTIMETER` constant, which not only depends on the speed encoder itself but on the vehicle too. 
 
 ###Software dependencies
+An effort was made to keep the external software dependencies as low as possible. Currently, the Smartcar Core, depends on the Adafruit Motor shield library to control the motors and the Wire library to communicate with the gyroscope. It possible for both of these dependencies to be eliminated, if the pins attached to the motor shield are controlled directly, an h-bridge is used or a gyroscope that does not use the I2C ports is attached. In both of these cases however, the equivalent private methods will need to be re-implemented.
 
 ###What to change
+
+* **Motor shield**
+
+* **Gyroscope**
+
+* **Speed encoder**
