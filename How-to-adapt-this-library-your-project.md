@@ -7,6 +7,15 @@ This library was developed in order to be used within the context of a specific 
 * [What to change](#what-to-change)
 
 ###Hardware components used
+* Arduino
+
+* Adafruit Motor Shield v.1
+
+* Gyroscope
+
+* SHARP Infrared
+
+* Hall sensor
 
 ###Software dependencies
 
