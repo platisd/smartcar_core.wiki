@@ -5,3 +5,9 @@ This library was developed in order to be used within the context of a specific 
 * Hardware components used
 * Software dependencies
 * What to change
+
+###Hardware components used
+
+###Software dependencies
+
+###What to change
