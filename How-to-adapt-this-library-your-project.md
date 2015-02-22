@@ -13,7 +13,7 @@ The most major dependency of his library is on the Arduino development board. Mo
 
 * **Motor shield**
 
-The library in its current state, is assuming that an Adafruit Motor Shield (v.1) is attached to an Arduino Mega and therefore uses the [Adafruit Motor shield library](https://github.com/platisd/Adafruit-Motor-Shield-library) to control the motors. Other shields or just plain h-bridges could be used, however that would require the re-implementation of the various private methods that control the motors of the car, namely the `void setLeftDirectionAndSpeed(int direction, int speed)` and `void setRightDirectionAndSpeed(int direction, int speed)` as well as the constants `FORWARD`, `BACKWARD` and `RELEASE` to be declared.
+The library in its current state, is assuming that an Adafruit Motor Shield (v.1) is attached to an Arduino Mega and therefore uses the [Adafruit Motor shield library](https://github.com/platisd/Adafruit-Motor-Shield-library) to control the motors. Other shields or just plain h-bridges could be used, however that would require the re-implementation of the various methods that control the motors of the car, namely the `void setLeftMotorsDirection(int direction)`, `void setRightMotorsDirection(int direction)`, `void setLeftMotorsSpeed(int speed)` and `void setRightMotorsSpeed (int speed)` as well as the constants `FORWARD`, `BACKWARD` and `RELEASE` to be declared.
 
 * **Gyroscope**
 
@@ -29,6 +29,20 @@ An effort was made to keep the external software dependencies as low as possible
 ###What to change
 
 * **Motor shield**
+
+If you want to use a different way to control the motors, then you will have find a different way to represent the various motors, which are not declared as AF_DCmotor variables, that are initialized in the `Smartcar()` constructor. Next, you need to modify the `void setLeftMotorsDirection(int direction)`, `void setRightMotorsDirection(int direction)`, `void setLeftMotorsSpeed(int speed)` and `void setRightMotorsSpeed (int speed)` accordingly. That is because these functions utilize the Adafruit motor shield (v.1) library, to manage the speed and direction of the motors.
+
+For example in the following example, the methods use the AF_DCmotor variables and methods such as run(int direction) and setSpeed(int speed) in order to provide the intended functionality.
+```arduino
+void Smartcar::setRightMotorsDirection(int direction){
+	motorRight1.run(direction);
+	motorRight2.run(direction);
+}
+void Smartcar::setLeftMotorsSpeed(int speed){
+	motorLeft1.setSpeed(speed);
+	motorLeft2.setSpeed(speed);
+}
+```
 
 * **Gyroscope**
 
