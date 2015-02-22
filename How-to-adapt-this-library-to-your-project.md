@@ -47,7 +47,7 @@ Finally, you will have to declare the constants `FORWARD`, `BACKWARD` and `RELEA
 
 * **Gyroscope**
 
-If you are planning to use a different I2C gyroscope than the L3G4200, then you should just adjust (or remove) the following constants, in the `Smartcar.h` header file.
+If you are planning to use a different I2C gyroscope than the L3G4200, then you should first adjust (or remove) the following constants, in the `Smartcar.h` header file and see if it works.
 
 ```arduino
 /* ====== Gyroscope (L3G4200D) constants ====== */
@@ -67,7 +67,7 @@ static const int GYRO_SAMPLING_RATE = 20;
 #endif
 ```
 
-That `#if` statements allow compatibility with the [Smartcar Sensors library](https://github.com/platisd/smartcar_sensors/), so if you are not planning to use sensors library, you can remove them. The `GYRO_THRESHOLD` constant is used to filter the noise that the L3G4200D gyroscope is producing, even when being still. You are advised to use your own implementation of these methods and just use a method `int getGyroValues()` to get the current reading from the gyroscope, so to maintain compatibility with the rest of the library.
+That `#if` statements allow compatibility with the [Smartcar Sensors library](https://github.com/platisd/smartcar_sensors/), so if you are not planning to use sensors library, you can remove them. The `GYRO_THRESHOLD` constant is used to filter the noise that the L3G4200D gyroscope is producing, even when being still. If this does not work, then you are advised to use your own implementation, as you would if you would be using a non-I2C gyroscope (see below) and just use a method `int getGyroValues()` to get the current reading from the gyroscope, so to maintain compatibility with the rest of the library.
 
 If you are planning to use a non-I2C gyroscope (SPI or analog) then you will have to re-implement the `int getGyroValues()` function that provides the gyroscope reading and therefore modify or remove the `int setupL3G4200D(int scale)`, `int readRegister(int deviceAddress, byte address)` ,`void writeRegister(int deviceAddress, byte address, byte val)` private methods.
 
