@@ -32,7 +32,7 @@ An effort was made to keep the external software dependencies as low as possible
 
 If you want to use a different way to control the motors, then you will have find a different way to represent the various motors, which are not declared as AF_DCmotor variables, that are initialized in the `Smartcar()` constructor. Next, you need to modify the `void setLeftMotorsDirection(int direction)`, `void setRightMotorsDirection(int direction)`, `void setLeftMotorsSpeed(int speed)` and `void setRightMotorsSpeed (int speed)` accordingly. That is because these functions utilize the Adafruit motor shield (v.1) library, to manage the speed and direction of the motors.
 
-For example in the following example, the methods use the AF_DCmotor variables and methods such as run(int direction) and setSpeed(int speed) in order to provide the intended functionality.
+In the following example, the methods use the AF_DCmotor variables and methods such as run(int direction) and setSpeed(int speed) in order to provide the intended functionality.
 ```arduino
 void Smartcar::setRightMotorsDirection(int direction){
 	motorRight1.run(direction);
