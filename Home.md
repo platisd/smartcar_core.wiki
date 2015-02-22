@@ -12,7 +12,7 @@ Here you will find all the appropriate documentation you need to get you going w
 * Library documentation
 * [How to adapt this library your (non-Smartcar) project]
 
-[How to adapt this library your (non-Smartcar) project]:How-to-adapt-this-library-your-project
+[How to adapt this library your (non-Smartcar) project]:How-to-adapt-this-library-to-your-project
 [Start-up guide]:Start-up-guide
 [API documentation]:API-documentation
 [Example sketches]:Example-sketches
