@@ -1,5 +1,5 @@
 ## Introduction
-This library was developed in order to be used within the context of a specific university course, in a very specific hardware platform, the *Smartcar*. The Smartcar that uses this library, was given to the undergraduate students students, as a finished product, so they can increase its functionality and business value. In other words they were not given a library and tasked to adapt it to their specific platform, something like this would be out of the learning goals of the course, therefore deployability was not a major design driver. Nonetheless, it should be relatively easy to adapt this library to other systems, especially if they are Arduino based and utilize the Adafruit Motor Shield (v.1). Below the hardware and software specific aspects of the library will be analyzed, along with suggestions on how to adapt it to your own project. A good practice in API design is to hide implementation details from the eyes of the user, so in the best case scenario, the changes you have made to the library, should not affect the way it is used, so the API will ideally remain the same.
+This library was developed in order to be used within the context of a specific university course, in a very specific hardware platform, the *Smartcar*. The Smartcar that uses this library, was given to the undergraduate students students, as a finished product, so they can increase its functionality and business value. In other words they were not given a library and tasked to adapt it to their specific platform, something like this would be out of the learning goals of the course, therefore deployability was not a major design driver. Nonetheless, it should be relatively easy to adapt this library to other systems, especially if they are Arduino based and utilize the Adafruit Motor Shield (v.1). Below the hardware and software specific aspects of the library will be analyzed, along with suggestions on how to adapt it to your own project, by changing the `Smartcar.h` and `Smartcar.cpp` files. A good practice in API design is to hide implementation details from the eyes of the user, so in the best case scenario, the changes you have made to the library, should not affect the way it is used, so the API will ideally remain the same.
 
 ##Contents
 * [Hardware components used](#hardware-components-used)
@@ -21,7 +21,7 @@ The library at the moment, uses the [L3G4200](http://www.st.com/web/en/resource/
 
 * **Speed encoder**
 
-The library uses a cheap, simple yet efficient speed encoder that just sends pulses to an interrupt pin. It uses the [LM393](http://www.onsemi.com/pub_link/Collateral/LM393-D.PDF) *Low Offset Voltage Dual Comparator*. All hall sensor speed encoders that operate similarly should be compatible. The only thing that could change is the `PULSES_PER_CENTIMETER` constant, which not only depends on the speed encoder itself but on the vehicle too. 
+The library uses a cheap, simple yet efficient speed encoder that just sends pulses to an interrupt pin. The sensor utilizes the [LM393](http://www.onsemi.com/pub_link/Collateral/LM393-D.PDF) *Low Offset Voltage Dual Comparator*. All hall sensor speed encoders that operate similarly should be compatible. The only thing that *must* change are the `PULSES_PER_CENTIMETER` and `ODOMETER_PIN` constants, which not only depend on the speed encoder itself but on the vehicle setup too. 
 
 ###Software dependencies
 An effort was made to keep the external software dependencies as low as possible. Currently, the Smartcar Core, depends on the Adafruit Motor shield library to control the motors and the Wire library to communicate with the gyroscope. It possible for both of these dependencies to be eliminated, if the pins attached to the motor shield are controlled directly, an h-bridge is used or a gyroscope that does not use the I2C ports is attached. In both of these cases however, the equivalent private methods will need to be re-implemented.
@@ -43,7 +43,34 @@ void Smartcar::setLeftMotorsSpeed(int speed){
 	motorLeft2.setSpeed(speed);
 }
 ```
+Finally, you will have to declare the constants `FORWARD`, `BACKWARD` and `RELEASE` again as integers of your choice.
 
 * **Gyroscope**
 
+If you are planning to use a different I2C gyroscope than the L3G4200, then you should just adjust (or remove) the following constants, in the `Smartcar.h` header file.
+
+```arduino
+/* ====== Gyroscope (L3G4200D) constants ====== */
+static const int GYRO_SAMPLING_RATE = 20;
+#ifndef Smartcar_sensors_h
+	static const int GYRO_OFFSET = 20;
+	static const float GYRO_SENSITIVITY = 0.07;
+	static const int GYRO_THRESHOLD = 12; //determined experimentally
+
+	static const int CTRL_REG1 = 0x20;
+	static const int CTRL_REG2 =  0x21;
+	static const int CTRL_REG3 = 0x22;
+	static const int CTRL_REG4 = 0x23;
+	static const int CTRL_REG5 = 0x24;
+
+	static const int L3G4200D_Address = 105; //gyroscope I2C address
+#endif
+```
+
+That `#if` statements allow compatibility with the [Smartcar Sensors library](https://github.com/platisd/smartcar_sensors/), so if you are not planning to use sensors library, you can remove them. The `GYRO_THRESHOLD` constant is used to filter the noise that the L3G4200D gyroscope is producing, even when being still. You are advised to use your own implementation of these methods and just use a method `int getGyroValues()` to get the current reading from the gyroscope, so to maintain compatibility with the rest of the library.
+
+If you are planning to use a non-I2C gyroscope (SPI or analog) then you will have to re-implement the `int getGyroValues()` function that provides the gyroscope reading and therefore modify or remove the `int setupL3G4200D(int scale)`, `int readRegister(int deviceAddress, byte address)` ,`void writeRegister(int deviceAddress, byte address, byte val)` private methods.
+
 * **Speed encoder**
+
+Always adjust the ``PULSES_PER_CENTIMETER` constant, since the value in the library is specific to the Smartcar and its motors. Moreover, do not forget to update the appropriate _interrupt_ pin, in the `ODOMETER_PIN` constant of `Smartcar.h`, depending on your own connections.
