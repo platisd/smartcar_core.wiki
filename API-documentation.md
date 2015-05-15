@@ -48,7 +48,6 @@ The constructor of a Smartcar instance. You have to _instantiate_ a Smartcar in 
     Smartcar simeon;
     
     void setup(){
-        simeon.begin();
     /* put your setup code here to run once */
     }
     void loop(){
